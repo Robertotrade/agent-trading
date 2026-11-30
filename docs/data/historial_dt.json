@@ -1852,10 +1852,126 @@
     ]
    },
    "spy": -0.002824
+  },
+  {
+   "dia": "2026-11-30",
+   "anotado": "2026-11-30 22:36 UTC",
+   "modelo_entrenado": "2026-11-27T22:26:50.195655+00:00",
+   "modelo_vio_hasta": "2026-11-25",
+   "agente": {
+    "resultado_dia": 0.0,
+    "operaciones": []
+   },
+   "regla": {
+    "resultado_dia": -0.001679,
+    "operaciones": [
+     {
+      "ticker": "TMUS",
+      "lado": "CORTO",
+      "hora": "09:35",
+      "entrada": 167.4,
+      "salida": 167.8646,
+      "neto": -0.003435,
+      "motivo": "stop",
+      "espera_bps": -17.2
+     },
+     {
+      "ticker": "SHOP",
+      "lado": "CORTO",
+      "hora": "09:35",
+      "entrada": 133.27,
+      "salida": 134.0906,
+      "neto": -0.006833,
+      "motivo": "dudoso",
+      "espera_bps": -24.2
+     },
+     {
+      "ticker": "HON",
+      "lado": "CORTO",
+      "hora": "09:35",
+      "entrada": 229.415,
+      "salida": 229.1201,
+      "neto": 0.000642,
+      "motivo": "dudoso",
+      "espera_bps": -12.4
+     },
+     {
+      "ticker": "V",
+      "lado": "CORTO",
+      "hora": "09:35",
+      "entrada": 427.53,
+      "salida": 428.4288,
+      "neto": -0.002726,
+      "motivo": "stop",
+      "espera_bps": -8.6
+     },
+     {
+      "ticker": "JNJ",
+      "lado": "CORTO",
+      "hora": "09:35",
+      "entrada": 273.24,
+      "salida": 273.8448,
+      "neto": -0.00285,
+      "motivo": "stop",
+      "espera_bps": -11.8
+     },
+     {
+      "ticker": "VZ",
+      "lado": "CORTO",
+      "hora": "09:35",
+      "entrada": 46.67,
+      "salida": 46.7624,
+      "neto": -0.002793,
+      "motivo": "stop",
+      "espera_bps": -12.0
+     },
+     {
+      "ticker": "SO",
+      "lado": "CORTO",
+      "hora": "09:35",
+      "entrada": 94.97,
+      "salida": 94.35,
+      "neto": 0.005823,
+      "motivo": "cierre",
+      "espera_bps": -10.9
+     },
+     {
+      "ticker": "TSLA",
+      "lado": "CORTO",
+      "hora": "09:45",
+      "entrada": 406.89,
+      "salida": 408.8985,
+      "neto": -0.005561,
+      "motivo": "dudoso",
+      "espera_bps": -24.2
+     },
+     {
+      "ticker": "EOG",
+      "lado": "COMPRA",
+      "hora": "09:45",
+      "entrada": 151.8,
+      "salida": 151.4011,
+      "neto": -0.003294,
+      "motivo": "stop",
+      "espera_bps": -11.5
+     },
+     {
+      "ticker": "SLB",
+      "lado": "CORTO",
+      "hora": "10:25",
+      "entrada": 49.67,
+      "salida": 49.42,
+      "neto": 0.004232,
+      "motivo": "cierre",
+      "espera_bps": -13.4
+     }
+    ]
+   },
+   "spy": 0.008486
   }
  ],
  "resumen": {
-  "dias": 15,
+  "dias": 16,
   "fechas": [
    "2026-11-05",
    "2026-11-06",
@@ -1871,7 +1987,8 @@
    "2026-11-20",
    "2026-11-23",
    "2026-11-24",
-   "2026-11-25"
+   "2026-11-25",
+   "2026-11-30"
   ],
   "agente": {
    "retorno_total": 0.00787,
@@ -1893,14 +2010,15 @@
     1.01136,
     1.00967,
     1.01082,
+    1.00787,
     1.00787
    ]
   },
   "regla": {
-   "retorno_total": 0.0047,
-   "operaciones": 129,
-   "ganadoras": 0.186,
-   "promedio_bps": 3.76,
+   "retorno_total": 0.00302,
+   "operaciones": 139,
+   "ganadoras": 0.1942,
+   "promedio_bps": 2.28,
    "curva": [
     1.0072,
     1.00544,
@@ -1916,11 +2034,12 @@
     1.0075,
     1.0044,
     1.00752,
-    1.0047
+    1.0047,
+    1.00302
    ]
   },
   "spy": {
-   "retorno_total": -0.06516,
+   "retorno_total": -0.05723,
    "curva": [
     0.95618,
     0.95906,
@@ -1936,7 +2055,8 @@
     0.90112,
     0.94218,
     0.93749,
-    0.93484
+    0.93484,
+    0.94277
    ]
   }
  }
