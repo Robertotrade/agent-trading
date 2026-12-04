@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03 21:30 UTC",
+  "actualizado": "2026-12-04 16:00 UTC",
   "modo": "sin_broker",
   "simulacion": true,
   "top_n": 10,
@@ -9,702 +9,702 @@
   "senales": [
     {
       "ticker": "NOW",
-      "prob": 0.602,
-      "precio": 87.75,
-      "fecha_datos": "2026-12-03",
-      "senal": "COMPRA"
-    },
-    {
-      "ticker": "MSFT",
-      "prob": 0.5507,
-      "precio": 467.11,
-      "fecha_datos": "2026-12-03",
+      "prob": 0.6042,
+      "precio": 87.688,
+      "fecha_datos": "2026-12-04",
       "senal": "COMPRA"
     },
     {
       "ticker": "CRM",
-      "prob": 0.5386,
-      "precio": 182.88,
-      "fecha_datos": "2026-12-03",
+      "prob": 0.594,
+      "precio": 187.25,
+      "fecha_datos": "2026-12-04",
       "senal": "COMPRA"
     },
     {
-      "ticker": "INTU",
-      "prob": 0.5368,
-      "precio": 272.51,
-      "fecha_datos": "2026-12-03",
-      "senal": "COMPRA"
-    },
-    {
-      "ticker": "PG",
-      "prob": 0.5361,
-      "precio": 175.15,
-      "fecha_datos": "2026-12-03",
+      "ticker": "GS",
+      "prob": 0.5747,
+      "precio": 823.75,
+      "fecha_datos": "2026-12-04",
       "senal": "COMPRA"
     },
     {
       "ticker": "ELV",
-      "prob": 0.5352,
-      "precio": 387.47,
-      "fecha_datos": "2026-12-03",
+      "prob": 0.5649,
+      "precio": 388.831,
+      "fecha_datos": "2026-12-04",
       "senal": "COMPRA"
     },
     {
-      "ticker": "LLY",
-      "prob": 0.5343,
-      "precio": 1390.95,
-      "fecha_datos": "2026-12-03",
+      "ticker": "MSFT",
+      "prob": 0.5647,
+      "precio": 451.98,
+      "fecha_datos": "2026-12-04",
       "senal": "COMPRA"
     },
     {
-      "ticker": "AMGN",
-      "prob": 0.5342,
-      "precio": 477.52,
-      "fecha_datos": "2026-12-03",
+      "ticker": "CAT",
+      "prob": 0.5643,
+      "precio": 590.105,
+      "fecha_datos": "2026-12-04",
       "senal": "COMPRA"
-    },
-    {
-      "ticker": "COST",
-      "prob": 0.5331,
-      "precio": 1095.26,
-      "fecha_datos": "2026-12-03",
-      "senal": "COMPRA"
-    },
-    {
-      "ticker": "VRTX",
-      "prob": 0.5312,
-      "precio": 532.75,
-      "fecha_datos": "2026-12-03",
-      "senal": "COMPRA"
-    },
-    {
-      "ticker": "ADBE",
-      "prob": 0.5298,
-      "precio": 217.81,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "GILD",
-      "prob": 0.5291,
-      "precio": 171.8,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "IBM",
-      "prob": 0.5283,
-      "precio": 274.67,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "LOW",
-      "prob": 0.5281,
-      "precio": 238.08,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "HD",
-      "prob": 0.5256,
-      "precio": 354.87,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "ORCL",
-      "prob": 0.5254,
-      "precio": 107.69,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "ADP",
-      "prob": 0.524,
-      "precio": 315.21,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "BKNG",
-      "prob": 0.5231,
-      "precio": 147.92,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "DHR",
-      "prob": 0.5226,
-      "precio": 228.38,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "UPS",
-      "prob": 0.5217,
-      "precio": 119.13,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "MO",
-      "prob": 0.5201,
-      "precio": 77.13,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "MMM",
-      "prob": 0.5195,
-      "precio": 190.97,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
     },
     {
       "ticker": "BAC",
+      "prob": 0.5632,
+      "precio": 46.715,
+      "fecha_datos": "2026-12-04",
+      "senal": "COMPRA"
+    },
+    {
+      "ticker": "ORCL",
+      "prob": 0.56,
+      "precio": 98.585,
+      "fecha_datos": "2026-12-04",
+      "senal": "COMPRA"
+    },
+    {
+      "ticker": "NFLX",
+      "prob": 0.5574,
+      "precio": 59.44,
+      "fecha_datos": "2026-12-04",
+      "senal": "COMPRA"
+    },
+    {
+      "ticker": "TMO",
+      "prob": 0.5571,
+      "precio": 699.0452,
+      "fecha_datos": "2026-12-04",
+      "senal": "COMPRA"
+    },
+    {
+      "ticker": "MS",
+      "prob": 0.5516,
+      "precio": 170.61,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "MDLZ",
+      "prob": 0.5512,
+      "precio": 67.19,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "GOOGL",
+      "prob": 0.5501,
+      "precio": 286.225,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "C",
+      "prob": 0.547,
+      "precio": 116.3,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "AMZN",
+      "prob": 0.5443,
+      "precio": 252.74,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "VZ",
+      "prob": 0.543,
+      "precio": 48.95,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "MRK",
+      "prob": 0.5422,
+      "precio": 145.685,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "TSLA",
+      "prob": 0.5412,
+      "precio": 411.295,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "SLB",
+      "prob": 0.5401,
+      "precio": 48.665,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "JNJ",
+      "prob": 0.54,
+      "precio": 270.36,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "ADBE",
+      "prob": 0.54,
+      "precio": 224.385,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "PFE",
+      "prob": 0.5376,
+      "precio": 28.8309,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "BLK",
+      "prob": 0.5374,
+      "precio": 1146.105,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "VRTX",
+      "prob": 0.536,
+      "precio": 544.07,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "PYPL",
+      "prob": 0.5358,
+      "precio": 58.14,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "META",
+      "prob": 0.5356,
+      "precio": 630.26,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "COP",
+      "prob": 0.5348,
+      "precio": 137.535,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "MDT",
+      "prob": 0.5347,
+      "precio": 95.44,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "BA",
+      "prob": 0.5327,
+      "precio": 173.565,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "DE",
+      "prob": 0.5324,
+      "precio": 676.4,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "CMCSA",
+      "prob": 0.5301,
+      "precio": 25.3001,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "INTC",
+      "prob": 0.5289,
+      "precio": 58.065,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "BRK-B",
+      "prob": 0.5289,
+      "precio": 582.3,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "CL",
+      "prob": 0.5288,
+      "precio": 99.685,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "SCHW",
+      "prob": 0.5278,
+      "precio": 90.765,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "QCOM",
+      "prob": 0.5277,
+      "precio": 164.43,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "KO",
+      "prob": 0.5272,
+      "precio": 95.68,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "INTU",
+      "prob": 0.5254,
+      "precio": 287.375,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "MET",
+      "prob": 0.5231,
+      "precio": 100.07,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "GE",
+      "prob": 0.5231,
+      "precio": 337.69,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "TGT",
+      "prob": 0.5228,
+      "precio": 178.9,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "AAPL",
+      "prob": 0.5226,
+      "precio": 347.24,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "EOG",
+      "prob": 0.5219,
+      "precio": 149.76,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "AMD",
+      "prob": 0.5215,
+      "precio": 441.4955,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "ABT",
+      "prob": 0.5214,
+      "precio": 104.47,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "TXN",
+      "prob": 0.5213,
+      "precio": 282.155,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "RTX",
+      "prob": 0.5209,
+      "precio": 207.635,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "BMY",
+      "prob": 0.5206,
+      "precio": 64.54,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "ABBV",
+      "prob": 0.5199,
+      "precio": 287.875,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "WMT",
+      "prob": 0.5197,
+      "precio": 128.035,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "FDX",
       "prob": 0.5191,
-      "precio": 47.49,
-      "fecha_datos": "2026-12-03",
+      "precio": 326.11,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "SO",
+      "prob": 0.5191,
+      "precio": 96.64,
+      "fecha_datos": "2026-12-04",
       "senal": "NADA"
     },
     {
       "ticker": "UNP",
       "prob": 0.5188,
-      "precio": 301.96,
-      "fecha_datos": "2026-12-03",
+      "precio": 304.235,
+      "fecha_datos": "2026-12-04",
       "senal": "NADA"
     },
     {
-      "ticker": "TMO",
-      "prob": 0.5182,
-      "precio": 694.51,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "NFLX",
-      "prob": 0.5172,
-      "precio": 59.78,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "MA",
-      "prob": 0.5167,
-      "precio": 666.83,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "DIS",
-      "prob": 0.5162,
-      "precio": 129.95,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "MDLZ",
-      "prob": 0.5154,
-      "precio": 66.46,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "LMT",
-      "prob": 0.5153,
-      "precio": 618.28,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "TGT",
-      "prob": 0.5153,
-      "precio": 175.95,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "CL",
-      "prob": 0.5141,
-      "precio": 98.46,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "RTX",
-      "prob": 0.5113,
-      "precio": 205.49,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "ABBV",
-      "prob": 0.5109,
-      "precio": 285.6,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "SLB",
-      "prob": 0.5104,
-      "precio": 49.15,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "MDT",
-      "prob": 0.5103,
-      "precio": 92.97,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "GE",
-      "prob": 0.51,
-      "precio": 339.54,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "SBUX",
-      "prob": 0.5092,
-      "precio": 109.4,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "MS",
-      "prob": 0.5085,
-      "precio": 173.73,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "FDX",
-      "prob": 0.5081,
-      "precio": 324.91,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "AAPL",
-      "prob": 0.508,
-      "precio": 346.85,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "KO",
-      "prob": 0.5075,
-      "precio": 94.85,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "ABT",
-      "prob": 0.5062,
-      "precio": 102.11,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "XOM",
-      "prob": 0.5058,
-      "precio": 161.37,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "SCHW",
-      "prob": 0.5046,
-      "precio": 90.53,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "WFC",
-      "prob": 0.5044,
-      "precio": 81.06,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "MCD",
-      "prob": 0.5041,
-      "precio": 281.0,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "LIN",
-      "prob": 0.504,
-      "precio": 528.14,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "UNH",
-      "prob": 0.504,
-      "precio": 362.97,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "MET",
-      "prob": 0.5038,
-      "precio": 99.48,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "JNJ",
-      "prob": 0.5037,
-      "precio": 264.38,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "SPGI",
-      "prob": 0.5034,
-      "precio": 461.07,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "SO",
-      "prob": 0.5034,
-      "precio": 96.15,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "V",
-      "prob": 0.503,
-      "precio": 430.33,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "BLK",
-      "prob": 0.5026,
-      "precio": 1158.36,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "CVX",
-      "prob": 0.5022,
-      "precio": 212.33,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "C",
-      "prob": 0.5016,
-      "precio": 117.62,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "MRK",
-      "prob": 0.5015,
-      "precio": 142.75,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "PM",
-      "prob": 0.5011,
-      "precio": 188.05,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "CSCO",
-      "prob": 0.5006,
-      "precio": 109.06,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "META",
-      "prob": 0.5003,
-      "precio": 627.51,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "PFE",
-      "prob": 0.5002,
-      "precio": 28.32,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "JPM",
-      "prob": 0.4997,
-      "precio": 320.91,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "PYPL",
-      "prob": 0.4996,
-      "precio": 58.03,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "CVS",
-      "prob": 0.4986,
-      "precio": 85.31,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "HON",
-      "prob": 0.4977,
-      "precio": 237.32,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "EOG",
-      "prob": 0.4967,
-      "precio": 149.75,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "WMT",
-      "prob": 0.4963,
-      "precio": 126.04,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "COP",
-      "prob": 0.4963,
-      "precio": 137.51,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "BMY",
-      "prob": 0.4959,
-      "precio": 63.13,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "DE",
-      "prob": 0.4958,
-      "precio": 665.79,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "TSLA",
-      "prob": 0.4944,
-      "precio": 424.76,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "AMT",
-      "prob": 0.494,
-      "precio": 181.78,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "AMZN",
-      "prob": 0.4938,
-      "precio": 258.78,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "QCOM",
-      "prob": 0.4933,
-      "precio": 169.03,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "CMCSA",
-      "prob": 0.4908,
-      "precio": 24.91,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "BRK-B",
-      "prob": 0.4898,
-      "precio": 574.46,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "GOOGL",
-      "prob": 0.4889,
-      "precio": 291.71,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "GS",
-      "prob": 0.4847,
-      "precio": 842.57,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "VZ",
-      "prob": 0.4844,
-      "precio": 47.43,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "BA",
-      "prob": 0.4836,
-      "precio": 173.57,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "USB",
-      "prob": 0.4833,
-      "precio": 56.94,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "TMUS",
-      "prob": 0.4828,
-      "precio": 168.72,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "DUK",
-      "prob": 0.4822,
-      "precio": 131.35,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "CI",
-      "prob": 0.4802,
-      "precio": 269.22,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "TXN",
-      "prob": 0.4748,
-      "precio": 294.63,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "NEE",
-      "prob": 0.4711,
-      "precio": 87.44,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "NKE",
-      "prob": 0.4697,
-      "precio": 36.07,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "AXP",
-      "prob": 0.4667,
-      "precio": 313.06,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "CAT",
-      "prob": 0.4663,
-      "precio": 596.11,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "T",
-      "prob": 0.4662,
-      "precio": 22.89,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "ISRG",
-      "prob": 0.4653,
-      "precio": 419.0,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "PEP",
-      "prob": 0.4635,
-      "precio": 139.51,
-      "fecha_datos": "2026-12-03",
-      "senal": "NADA"
-    },
-    {
-      "ticker": "NVDA",
-      "prob": 0.4619,
-      "precio": 150.57,
-      "fecha_datos": "2026-12-03",
+      "ticker": "AMGN",
+      "prob": 0.5179,
+      "precio": 486.82,
+      "fecha_datos": "2026-12-04",
       "senal": "NADA"
     },
     {
       "ticker": "AVGO",
-      "prob": 0.4373,
-      "precio": 344.08,
-      "fecha_datos": "2026-12-03",
+      "prob": 0.5177,
+      "precio": 313.78,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "DHR",
+      "prob": 0.5171,
+      "precio": 230.71,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "GILD",
+      "prob": 0.5164,
+      "precio": 175.826,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "CSCO",
+      "prob": 0.5162,
+      "precio": 108.87,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "LLY",
+      "prob": 0.5161,
+      "precio": 1421.67,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "LMT",
+      "prob": 0.5159,
+      "precio": 623.19,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "CVX",
+      "prob": 0.5154,
+      "precio": 211.43,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "USB",
+      "prob": 0.514,
+      "precio": 56.79,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "AMT",
+      "prob": 0.5138,
+      "precio": 186.37,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "IBM",
+      "prob": 0.513,
+      "precio": 276.5,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "JPM",
+      "prob": 0.5122,
+      "precio": 319.06,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "HD",
+      "prob": 0.5104,
+      "precio": 362.125,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "MMM",
+      "prob": 0.5098,
+      "precio": 193.98,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "WFC",
+      "prob": 0.5093,
+      "precio": 81.015,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "CVS",
+      "prob": 0.5093,
+      "precio": 86.18,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "XOM",
+      "prob": 0.5079,
+      "precio": 162.21,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "PG",
+      "prob": 0.5073,
+      "precio": 177.13,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "V",
+      "prob": 0.5063,
+      "precio": 433.985,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "MA",
+      "prob": 0.5063,
+      "precio": 672.855,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "UNH",
+      "prob": 0.5055,
+      "precio": 366.41,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "SPGI",
+      "prob": 0.5053,
+      "precio": 472.09,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "DUK",
+      "prob": 0.5051,
+      "precio": 132.52,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "COST",
+      "prob": 0.5049,
+      "precio": 1113.62,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "SBUX",
+      "prob": 0.5047,
+      "precio": 111.2,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "ADP",
+      "prob": 0.5045,
+      "precio": 323.25,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "LIN",
+      "prob": 0.5044,
+      "precio": 531.575,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "BKNG",
+      "prob": 0.5036,
+      "precio": 152.54,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "DIS",
+      "prob": 0.5028,
+      "precio": 130.625,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "HON",
+      "prob": 0.5025,
+      "precio": 236.785,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "TMUS",
+      "prob": 0.5022,
+      "precio": 171.83,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "MO",
+      "prob": 0.5016,
+      "precio": 79.05,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "MCD",
+      "prob": 0.5015,
+      "precio": 285.72,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "NEE",
+      "prob": 0.4996,
+      "precio": 88.07,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "PM",
+      "prob": 0.4995,
+      "precio": 191.5,
+      "fecha_datos": "2026-12-04",
       "senal": "NADA"
     },
     {
       "ticker": "AMAT",
-      "prob": 0.3767,
-      "precio": 344.08,
-      "fecha_datos": "2026-12-03",
+      "prob": 0.4968,
+      "precio": 320.205,
+      "fecha_datos": "2026-12-04",
       "senal": "NADA"
     },
     {
-      "ticker": "AMD",
-      "prob": 0.3617,
-      "precio": 490.43,
-      "fecha_datos": "2026-12-03",
+      "ticker": "T",
+      "prob": 0.4927,
+      "precio": 23.175,
+      "fecha_datos": "2026-12-04",
       "senal": "NADA"
     },
     {
-      "ticker": "INTC",
-      "prob": 0.3378,
-      "precio": 63.06,
-      "fecha_datos": "2026-12-03",
+      "ticker": "PEP",
+      "prob": 0.4926,
+      "precio": 139.18,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "CI",
+      "prob": 0.4874,
+      "precio": 274.46,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "AXP",
+      "prob": 0.4856,
+      "precio": 311.575,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "NKE",
+      "prob": 0.4845,
+      "precio": 35.89,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "ISRG",
+      "prob": 0.4806,
+      "precio": 427.18,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "UPS",
+      "prob": 0.4773,
+      "precio": 121.16,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "LOW",
+      "prob": 0.4639,
+      "precio": 242.47,
+      "fecha_datos": "2026-12-04",
       "senal": "NADA"
     },
     {
       "ticker": "LRCX",
-      "prob": 0.2869,
-      "precio": 210.94,
-      "fecha_datos": "2026-12-03",
+      "prob": 0.4632,
+      "precio": 195.44,
+      "fecha_datos": "2026-12-04",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "NVDA",
+      "prob": 0.4068,
+      "precio": 137.24,
+      "fecha_datos": "2026-12-04",
       "senal": "NADA"
     },
     {
       "ticker": "MU",
-      "prob": 0.2385,
-      "precio": 761.1,
-      "fecha_datos": "2026-12-03",
+      "prob": 0.3761,
+      "precio": 712.54,
+      "fecha_datos": "2026-12-04",
       "senal": "NADA"
     }
   ]
