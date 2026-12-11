@@ -563,132 +563,131 @@
   }
  ],
  "plan": {
-  "dia": "2026-12-09",
+  "dia": "2026-12-10",
   "es_hoy": false,
   "completo": true,
   "filas": [
    {
     "ticker": "ADBE",
-    "en_juego": 1.97,
-    "lado": "CORTO",
-    "entrar_en": 212.12,
-    "stop": 212.99,
-    "espera_bps": -23.0,
+    "en_juego": 13.01,
+    "lado": "COMPRA",
+    "entrar_en": 205.0,
+    "stop": 204.11,
+    "espera_bps": -22.1,
     "decision": "NO ENTRAR",
-    "estado": "rompió a las 09:35 · terminó -0.47% (stop dudoso)"
+    "estado": "rompió a las 10:05 · terminó -0.50% (stop dudoso)"
+   },
+   {
+    "ticker": "AVGO",
+    "en_juego": 2.9,
+    "lado": "COMPRA",
+    "entrar_en": 333.55,
+    "stop": 331.65,
+    "espera_bps": -34.3,
+    "decision": "NO ENTRAR",
+    "estado": "rompió a las 09:35 · terminó -0.63% (stop dudoso)"
+   },
+   {
+    "ticker": "TMUS",
+    "en_juego": 2.43,
+    "lado": "CORTO",
+    "entrar_en": 160.03,
+    "stop": 160.49,
+    "espera_bps": -10.6,
+    "decision": "NO ENTRAR",
+    "estado": "rompió a las 09:45 · terminó -0.36% (en el stop)"
    },
    {
     "ticker": "RIVN",
-    "en_juego": 1.89,
+    "en_juego": 2.38,
+    "lado": "COMPRA",
+    "entrar_en": 11.05,
+    "stop": 10.98,
+    "espera_bps": -26.7,
+    "decision": "NO ENTRAR",
+    "estado": "rompió a las 09:35 · terminó -0.78% (en el stop)"
+   },
+   {
+    "ticker": "CAT",
+    "en_juego": 1.77,
     "lado": "CORTO",
-    "entrar_en": 11.62,
-    "stop": 11.68,
-    "espera_bps": -39.5,
+    "entrar_en": 547.09,
+    "stop": 549.52,
+    "espera_bps": 0.1,
     "decision": "NO ENTRAR",
-    "estado": "rompió a las 09:35 · terminó -0.69% (en el stop)"
+    "estado": "rompió a las 09:35 · terminó -0.51% (en el stop)"
    },
    {
-    "ticker": "XOM",
-    "en_juego": 1.71,
+    "ticker": "BKNG",
+    "en_juego": 1.73,
     "lado": "COMPRA",
-    "entrar_en": 163.4,
-    "stop": 163.08,
-    "espera_bps": -10.1,
+    "entrar_en": 155.07,
+    "stop": 154.55,
+    "espera_bps": -12.4,
     "decision": "NO ENTRAR",
-    "estado": "rompió a las 09:35 · terminó -0.26% (stop dudoso)"
+    "estado": "rompió a las 09:35 · terminó -0.40% (en el stop)"
    },
    {
-    "ticker": "UNH",
-    "en_juego": 1.64,
+    "ticker": "TGT",
+    "en_juego": 1.72,
     "lado": "COMPRA",
-    "entrar_en": 361.83,
-    "stop": 360.31,
-    "espera_bps": -19.1,
+    "entrar_en": 167.48,
+    "stop": 166.97,
+    "espera_bps": -21.3,
     "decision": "NO ENTRAR",
-    "estado": "rompió a las 09:50 · terminó -0.48% (stop dudoso)"
+    "estado": "rompió a las 09:35 · terminó -0.37% (stop dudoso)"
    },
    {
     "ticker": "GOOGL",
-    "en_juego": 1.61,
+    "en_juego": 1.52,
     "lado": "COMPRA",
-    "entrar_en": 285.12,
-    "stop": 283.95,
-    "espera_bps": -19.2,
+    "entrar_en": 280.2,
+    "stop": 279.02,
+    "espera_bps": -12.9,
+    "decision": "NO ENTRAR",
+    "estado": "rompió a las 09:35 · terminó -0.48% (en el stop)"
+   },
+   {
+    "ticker": "AMT",
+    "en_juego": 1.38,
+    "lado": "COMPRA",
+    "entrar_en": 191.0,
+    "stop": 190.57,
+    "espera_bps": -17.4,
     "decision": "NO ENTRAR",
     "estado": "no rompió"
    },
    {
-    "ticker": "USB",
-    "en_juego": 1.45,
+    "ticker": "PEP",
+    "en_juego": 1.37,
     "lado": "COMPRA",
-    "entrar_en": 56.91,
-    "stop": 56.78,
-    "espera_bps": -13.2,
+    "entrar_en": 135.34,
+    "stop": 135.07,
+    "espera_bps": -17.2,
     "decision": "NO ENTRAR",
-    "estado": "no rompió"
+    "estado": "rompió a las 09:35 · terminó -0.27% (en el stop)"
    },
    {
-    "ticker": "AXP",
+    "ticker": "PFE",
     "en_juego": 1.34,
-    "lado": "COMPRA",
-    "entrar_en": 315.0,
-    "stop": 314.28,
-    "espera_bps": -8.9,
-    "decision": "NO ENTRAR",
-    "estado": "rompió a las 09:40 · terminó -0.29% (stop dudoso)"
-   },
-   {
-    "ticker": "DHR",
-    "en_juego": 1.33,
     "lado": "CORTO",
-    "entrar_en": 232.02,
-    "stop": 232.59,
-    "espera_bps": -19.9,
+    "entrar_en": 28.42,
+    "stop": 28.48,
+    "espera_bps": -18.5,
     "decision": "NO ENTRAR",
-    "estado": "rompió a las 09:35 · terminó -0.31% (stop dudoso)"
+    "estado": "rompió a las 10:50 · terminó +1.20% (al cierre)"
    },
    {
-    "ticker": "WFC",
-    "en_juego": 1.28,
-    "lado": "COMPRA",
-    "entrar_en": 80.67,
-    "stop": 80.46,
-    "espera_bps": -10.0,
+    "ticker": "UPS",
+    "en_juego": 1.34,
+    "lado": "CORTO",
+    "entrar_en": 110.16,
+    "stop": 110.43,
+    "espera_bps": -16.9,
     "decision": "NO ENTRAR",
-    "estado": "rompió a las 09:45 · terminó -0.33% (en el stop)"
-   },
-   {
-    "ticker": "COIN",
-    "en_juego": 1.2,
-    "lado": "COMPRA",
-    "entrar_en": 107.48,
-    "stop": 106.72,
-    "espera_bps": -43.9,
-    "decision": "NO ENTRAR",
-    "estado": "rompió a las 09:35 · terminó -0.78% (stop dudoso)"
-   },
-   {
-    "ticker": "ORCL",
-    "en_juego": 1.15,
-    "lado": "COMPRA",
-    "entrar_en": 99.41,
-    "stop": 98.69,
-    "espera_bps": -21.1,
-    "decision": "NO ENTRAR",
-    "estado": "rompió a las 09:35 · terminó -0.79% (stop dudoso)"
-   },
-   {
-    "ticker": "MSTR",
-    "en_juego": 1.14,
-    "lado": "COMPRA",
-    "entrar_en": 69.31,
-    "stop": 68.54,
-    "espera_bps": -44.9,
-    "decision": "NO ENTRAR",
-    "estado": "rompió a las 09:45 · terminó -1.19% (en el stop)"
+    "estado": "rompió a las 09:55 · terminó -0.32% (stop dudoso)"
    }
-  ],
-  "modelo": "anterior"
+  ]
  },
  "velas_patrones": [
   {
@@ -760,5 +759,6 @@
   "veces": 114582,
   "sube_pct": 0.4878,
   "promedio_bps": -1.14
- }
+ },
+ "plan_actualizado": "2026-12-11 07:19 UTC"
 }
