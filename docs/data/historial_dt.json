@@ -3046,10 +3046,126 @@
     ]
    },
    "spy": -0.012705
+  },
+  {
+   "dia": "2026-12-16",
+   "anotado": "2026-12-17 01:53 UTC",
+   "modelo_entrenado": "2026-12-16T09:35:24.271782+00:00",
+   "modelo_vio_hasta": "2026-12-15",
+   "agente": {
+    "resultado_dia": 0.0,
+    "operaciones": []
+   },
+   "regla": {
+    "resultado_dia": -0.000962,
+    "operaciones": [
+     {
+      "ticker": "CAT",
+      "lado": "COMPRA",
+      "hora": "09:35",
+      "entrada": 551.0,
+      "salida": 548.9036,
+      "neto": -0.004423,
+      "motivo": "dudoso",
+      "espera_bps": -41.1
+     },
+     {
+      "ticker": "AMT",
+      "lado": "COMPRA",
+      "hora": "09:35",
+      "entrada": 191.415,
+      "salida": 193.2921,
+      "neto": 0.009154,
+      "motivo": "dudoso",
+      "espera_bps": -8.0
+     },
+     {
+      "ticker": "DIS",
+      "lado": "CORTO",
+      "hora": "09:35",
+      "entrada": 124.18,
+      "salida": 124.4316,
+      "neto": -0.002706,
+      "motivo": "stop",
+      "espera_bps": -34.7
+     },
+     {
+      "ticker": "BKNG",
+      "lado": "COMPRA",
+      "hora": "09:40",
+      "entrada": 146.77,
+      "salida": 146.2131,
+      "neto": -0.004463,
+      "motivo": "stop",
+      "espera_bps": -18.8
+     },
+     {
+      "ticker": "SPGI",
+      "lado": "COMPRA",
+      "hora": "09:45",
+      "entrada": 437.398,
+      "salida": 436.357,
+      "neto": -0.003003,
+      "motivo": "stop",
+      "espera_bps": -13.7
+     },
+     {
+      "ticker": "AXP",
+      "lado": "CORTO",
+      "hora": "09:45",
+      "entrada": 286.87,
+      "salida": 287.6086,
+      "neto": -0.00321,
+      "motivo": "dudoso",
+      "espera_bps": -11.5
+     },
+     {
+      "ticker": "SO",
+      "lado": "CORTO",
+      "hora": "10:00",
+      "entrada": 90.65,
+      "salida": 90.7886,
+      "neto": -0.00224,
+      "motivo": "dudoso",
+      "espera_bps": -15.1
+     },
+     {
+      "ticker": "IBM",
+      "lado": "COMPRA",
+      "hora": "10:10",
+      "entrada": 266.92,
+      "salida": 265.8145,
+      "neto": -0.004779,
+      "motivo": "stop",
+      "espera_bps": 2.3
+     },
+     {
+      "ticker": "MS",
+      "lado": "COMPRA",
+      "hora": "13:45",
+      "entrada": 160.56,
+      "salida": 160.7357,
+      "neto": 0.000432,
+      "motivo": "dudoso",
+      "espera_bps": -18.1
+     },
+     {
+      "ticker": "UBER",
+      "lado": "COMPRA",
+      "hora": "15:25",
+      "entrada": 57.925,
+      "salida": 58.295,
+      "neto": 0.005615,
+      "motivo": "cierre",
+      "espera_bps": -19.5
+     }
+    ]
+   },
+   "spy": 0.01098
   }
  ],
  "resumen": {
-  "dias": 27,
+  "dias": 28,
   "fechas": [
    "2026-11-05",
    "2026-11-06",
@@ -3077,7 +3193,8 @@
    "2026-12-10",
    "2026-12-11",
    "2026-12-14",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-16"
   ],
   "agente": {
    "retorno_total": 0.00723,
@@ -3111,14 +3228,15 @@
     1.00753,
     1.00753,
     1.00753,
+    1.00723,
     1.00723
    ]
   },
   "regla": {
-   "retorno_total": -0.02463,
-   "operaciones": 227,
-   "ganadoras": 0.1366,
-   "promedio_bps": -10.9,
+   "retorno_total": -0.02557,
+   "operaciones": 237,
+   "ganadoras": 0.1435,
+   "promedio_bps": -10.84,
    "curva": [
     1.0072,
     1.00544,
@@ -3146,11 +3264,12 @@
     0.97961,
     0.97607,
     0.97398,
-    0.97537
+    0.97537,
+    0.97443
    ]
   },
   "spy": {
-   "retorno_total": -0.11331,
+   "retorno_total": -0.10357,
    "curva": [
     0.95618,
     0.95906,
@@ -3178,7 +3297,8 @@
     0.90587,
     0.90838,
     0.8981,
-    0.88669
+    0.88669,
+    0.89643
    ]
   }
  }
