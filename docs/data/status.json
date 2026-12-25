@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24 23:43 UTC",
+  "actualizado": "2026-12-25 20:29 UTC",
   "modo": "sin_broker",
   "simulacion": true,
   "top_n": 10,
@@ -176,13 +176,6 @@
       "senal": "NADA"
     },
     {
-      "ticker": "PM",
-      "prob": 0.5215,
-      "precio": 184.37,
-      "fecha_datos": "2026-12-24",
-      "senal": "NADA"
-    },
-    {
       "ticker": "PFE",
       "prob": 0.5215,
       "precio": 26.71,
@@ -291,6 +284,13 @@
       "ticker": "NOW",
       "prob": 0.5112,
       "precio": 80.26,
+      "fecha_datos": "2026-12-24",
+      "senal": "NADA"
+    },
+    {
+      "ticker": "PM",
+      "prob": 0.511,
+      "precio": 184.37,
       "fecha_datos": "2026-12-24",
       "senal": "NADA"
     },
@@ -506,7 +506,7 @@
     },
     {
       "ticker": "JNJ",
-      "prob": 0.4981,
+      "prob": 0.4988,
       "precio": 257.76,
       "fecha_datos": "2026-12-24",
       "senal": "NADA"
@@ -541,7 +541,7 @@
     },
     {
       "ticker": "WMT",
-      "prob": 0.493,
+      "prob": 0.4943,
       "precio": 124.71,
       "fecha_datos": "2026-12-24",
       "senal": "NADA"
