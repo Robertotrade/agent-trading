@@ -1,13 +1,13 @@
 {
  "version": 2,
- "entrenado": "2026-12-25 01:34 UTC",
+ "entrenado": "2026-12-26 01:29 UTC",
  "datos_demo": false,
  "dias_datos": 46,
  "desde": "2026-10-21",
  "hasta": "2026-12-24",
  "universo": 110,
- "rupturas": 3928,
- "auc_promedio": 0.4896,
+ "rupturas": 3925,
+ "auc_promedio": 0.4914,
  "examenes": [
   {
    "examen": 1,
@@ -15,8 +15,8 @@
    "hasta": "2026-12-02",
    "dias": 7,
    "rupturas": 646,
-   "auc": 0.4918,
-   "aciertos": 0.644
+   "auc": 0.4965,
+   "aciertos": 0.6378
   },
   {
    "examen": 2,
@@ -24,8 +24,8 @@
    "hasta": "2026-12-11",
    "dias": 7,
    "rupturas": 611,
-   "auc": 0.5487,
-   "aciertos": 0.8101
+   "auc": 0.5435,
+   "aciertos": 0.8085
   },
   {
    "examen": 3,
@@ -33,8 +33,8 @@
    "hasta": "2026-12-23",
    "dias": 8,
    "rupturas": 672,
-   "auc": 0.4283,
-   "aciertos": 0.7604
+   "auc": 0.4341,
+   "aciertos": 0.7485
   }
  ],
  "horizonte_min": 30,
@@ -48,18 +48,18 @@
  },
  "estrategias": {
   "agente": {
-   "operaciones": 23,
+   "operaciones": 24,
    "dias": 22,
-   "por_dia": 1.0,
-   "retorno_total": -0.0031,
-   "sharpe": -2.27,
-   "peor_caida": -0.0045,
-   "ganadoras": 0.1739,
-   "promedio_bps": -13.25,
-   "promedio_bruto_bps": -6.27,
-   "R_promedio": 0.127,
-   "factor_ganancia": 0.69,
-   "stops": 9
+   "por_dia": 1.1,
+   "retorno_total": -0.0035,
+   "sharpe": -2.59,
+   "peor_caida": -0.005,
+   "ganadoras": 0.1667,
+   "promedio_bps": -14.68,
+   "promedio_bruto_bps": -7.71,
+   "R_promedio": 0.08,
+   "factor_ganancia": 0.66,
+   "stops": 10
   },
   "regla": {
    "operaciones": 171,
@@ -140,9 +140,9 @@
    0.99764,
    0.99764,
    0.99764,
-   0.9972,
-   0.99695,
-   0.99695
+   0.99672,
+   0.99647,
+   0.99647
   ],
   "regla": [
    0.99858,
@@ -228,7 +228,7 @@
    "resultado": -0.00252,
    "R": -1.0,
    "motivo": "stop",
-   "espera_bps": 8.5,
+   "espera_bps": 16.7,
    "en_juego": 1.28
   },
   {
@@ -241,8 +241,21 @@
    "resultado": -0.00449,
    "R": -1.0,
    "motivo": "stop",
-   "espera_bps": 11.4,
+   "espera_bps": 7.1,
    "en_juego": 2.69
+  },
+  {
+   "dia": "2026-12-21",
+   "hora": "09:35",
+   "ticker": "PLTR",
+   "lado": "COMPRA",
+   "entrada": 208.59,
+   "salida": 207.74,
+   "resultado": -0.00473,
+   "R": -1.0,
+   "motivo": "stop",
+   "espera_bps": 8.8,
+   "en_juego": 1.55
   },
   {
    "dia": "2026-12-16",
@@ -254,21 +267,8 @@
    "resultado": -0.00478,
    "R": -1.0,
    "motivo": "stop",
-   "espera_bps": 16.3,
+   "espera_bps": 14.4,
    "en_juego": 3.54
-  },
-  {
-   "dia": "2026-12-14",
-   "hora": "09:35",
-   "ticker": "MET",
-   "lado": "COMPRA",
-   "entrada": 89.73,
-   "salida": 89.46,
-   "resultado": -0.00377,
-   "R": -1.0,
-   "motivo": "stop",
-   "espera_bps": 5.3,
-   "en_juego": 2.12
   },
   {
    "dia": "2026-12-14",
@@ -280,8 +280,21 @@
    "resultado": -0.00344,
    "R": -1.0,
    "motivo": "dudoso",
-   "espera_bps": 5.8,
+   "espera_bps": 6.4,
    "en_juego": 2.31
+  },
+  {
+   "dia": "2026-12-14",
+   "hora": "09:35",
+   "ticker": "MET",
+   "lado": "COMPRA",
+   "entrada": 89.73,
+   "salida": 89.46,
+   "resultado": -0.00377,
+   "R": -1.0,
+   "motivo": "stop",
+   "espera_bps": 8.5,
+   "en_juego": 2.12
   },
   {
    "dia": "2026-12-11",
@@ -293,7 +306,7 @@
    "resultado": -0.00461,
    "R": -1.0,
    "motivo": "dudoso",
-   "espera_bps": 20.1,
+   "espera_bps": 17.3,
    "en_juego": 1.58
   },
   {
@@ -306,7 +319,7 @@
    "resultado": 0.01257,
    "R": 5.37,
    "motivo": "cierre",
-   "espera_bps": 6.9,
+   "espera_bps": 7.1,
    "en_juego": 4.47
   },
   {
@@ -319,7 +332,7 @@
    "resultado": -0.00463,
    "R": -1.0,
    "motivo": "dudoso",
-   "espera_bps": 16.6,
+   "espera_bps": 18.3,
    "en_juego": 1.91
   },
   {
@@ -332,7 +345,7 @@
    "resultado": -0.01109,
    "R": -1.0,
    "motivo": "dudoso",
-   "espera_bps": 167.8,
+   "espera_bps": 178.4,
    "en_juego": 1.89
   },
   {
@@ -345,7 +358,7 @@
    "resultado": -0.00342,
    "R": -1.0,
    "motivo": "stop",
-   "espera_bps": 168.1,
+   "espera_bps": 158.5,
    "en_juego": 2.45
   },
   {
@@ -358,21 +371,8 @@
    "resultado": -0.00615,
    "R": -1.0,
    "motivo": "dudoso",
-   "espera_bps": 170.5,
+   "espera_bps": 169.3,
    "en_juego": 2.19
-  },
-  {
-   "dia": "2026-11-25",
-   "hora": "09:35",
-   "ticker": "CRM",
-   "lado": "CORTO",
-   "entrada": 189.84,
-   "salida": 190.7,
-   "resultado": -0.00515,
-   "R": -1.0,
-   "motivo": "dudoso",
-   "espera_bps": 212.1,
-   "en_juego": 2.25
   },
   {
    "dia": "2026-11-25",
@@ -384,8 +384,21 @@
    "resultado": -0.00345,
    "R": -1.0,
    "motivo": "stop",
-   "espera_bps": 217.9,
+   "espera_bps": 204.1,
    "en_juego": 2.22
+  },
+  {
+   "dia": "2026-11-25",
+   "hora": "09:35",
+   "ticker": "CRM",
+   "lado": "CORTO",
+   "entrada": 189.84,
+   "salida": 190.7,
+   "resultado": -0.00515,
+   "R": -1.0,
+   "motivo": "dudoso",
+   "espera_bps": 215.6,
+   "en_juego": 2.25
   },
   {
    "dia": "2026-11-24",
@@ -397,7 +410,7 @@
    "resultado": 0.02242,
    "R": 7.47,
    "motivo": "cierre",
-   "espera_bps": 8.2,
+   "espera_bps": 7.8,
    "en_juego": 1.73
   },
   {
@@ -410,7 +423,7 @@
    "resultado": -0.00755,
    "R": -1.0,
    "motivo": "dudoso",
-   "espera_bps": 90.7,
+   "espera_bps": 78.4,
    "en_juego": 2.43
   },
   {
@@ -423,21 +436,8 @@
    "resultado": -0.00871,
    "R": -1.0,
    "motivo": "dudoso",
-   "espera_bps": 107.0,
+   "espera_bps": 103.5,
    "en_juego": 3.35
-  },
-  {
-   "dia": "2026-11-23",
-   "hora": "09:35",
-   "ticker": "COIN",
-   "lado": "CORTO",
-   "entrada": 108.64,
-   "salida": 109.53,
-   "resultado": -0.00882,
-   "R": -1.0,
-   "motivo": "stop",
-   "espera_bps": 127.3,
-   "en_juego": 2.38
   },
   {
    "dia": "2026-11-23",
@@ -449,8 +449,21 @@
    "resultado": 0.02146,
    "R": 2.34,
    "motivo": "dudoso",
-   "espera_bps": 134.1,
+   "espera_bps": 120.2,
    "en_juego": 2.49
+  },
+  {
+   "dia": "2026-11-23",
+   "hora": "09:35",
+   "ticker": "COIN",
+   "lado": "CORTO",
+   "entrada": 108.64,
+   "salida": 109.53,
+   "resultado": -0.00882,
+   "R": -1.0,
+   "motivo": "stop",
+   "espera_bps": 126.3,
+   "en_juego": 2.38
   },
   {
    "dia": "2026-11-23",
@@ -462,7 +475,7 @@
    "resultado": -0.0087,
    "R": -1.0,
    "motivo": "dudoso",
-   "espera_bps": 167.3,
+   "espera_bps": 168.1,
    "en_juego": 2.87
   },
   {
@@ -475,7 +488,7 @@
    "resultado": -0.00439,
    "R": -1.0,
    "motivo": "stop",
-   "espera_bps": 187.3,
+   "espera_bps": 185.9,
    "en_juego": 2.89
   },
   {
@@ -488,7 +501,7 @@
    "resultado": -0.0,
    "R": 0.21,
    "motivo": "cierre",
-   "espera_bps": 24.0,
+   "espera_bps": 22.8,
    "en_juego": 3.45
   },
   {
@@ -501,7 +514,7 @@
    "resultado": 0.01293,
    "R": 5.52,
    "motivo": "cierre",
-   "espera_bps": 7.2,
+   "espera_bps": 10.7,
    "en_juego": 3.2
   },
   {
@@ -514,7 +527,7 @@
    "resultado": -0.00421,
    "R": -1.0,
    "motivo": "stop",
-   "espera_bps": 17.6,
+   "espera_bps": 19.1,
    "en_juego": 4.96
   }
  ],
@@ -564,6 +577,16 @@
     "estado": "rompió a las 09:35 · sigue abierta"
    },
    {
+    "ticker": "PLTR",
+    "en_juego": 0.66,
+    "lado": "COMPRA",
+    "entrar_en": 209.35,
+    "stop": 208.53,
+    "espera_bps": -2.5,
+    "decision": "NO ENTRAR",
+    "estado": "rompió a las 09:45 · sigue abierta"
+   },
+   {
     "ticker": "SCHW",
     "en_juego": 0.66,
     "lado": "CORTO",
@@ -574,22 +597,12 @@
     "estado": "rompió a las 09:35 · sigue abierta"
    },
    {
-    "ticker": "PLTR",
-    "en_juego": 0.63,
-    "lado": "COMPRA",
-    "entrar_en": 209.35,
-    "stop": 208.53,
-    "espera_bps": -2.5,
-    "decision": "NO ENTRAR",
-    "estado": "rompió a las 09:45 · sigue abierta"
-   },
-   {
     "ticker": "SHOP",
     "en_juego": 0.62,
     "lado": "COMPRA",
     "entrar_en": 181.69,
-    "stop": 180.8,
-    "espera_bps": 10.9,
+    "stop": 180.82,
+    "espera_bps": 13.9,
     "decision": "ENTRAR",
     "estado": "rompió a las 09:35 · sigue abierta"
    },
@@ -643,7 +656,8 @@
     "decision": "NO ENTRAR",
     "estado": "rompió a las 09:35 · sigue abierta"
    }
-  ]
+  ],
+  "modelo": "anterior"
  },
  "velas_patrones": [
   {
@@ -715,6 +729,5 @@
   "veces": 113664,
   "sube_pct": 0.4886,
   "promedio_bps": -1.16
- },
- "plan_actualizado": "2026-12-25 20:08 UTC"
+ }
 }
