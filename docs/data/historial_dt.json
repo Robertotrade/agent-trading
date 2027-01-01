@@ -3730,10 +3730,46 @@
     ]
    },
    "spy": -0.009019
+  },
+  {
+   "dia": "2026-12-31",
+   "anotado": "2027-01-01 01:59 UTC",
+   "modelo_entrenado": "2026-12-31T01:51:34.891738+00:00",
+   "modelo_vio_hasta": "2026-12-30",
+   "agente": {
+    "resultado_dia": 0.0,
+    "operaciones": []
+   },
+   "regla": {
+    "resultado_dia": -0.001101,
+    "operaciones": [
+     {
+      "ticker": "PLTR",
+      "lado": "CORTO",
+      "hora": "09:35",
+      "entrada": 213.16,
+      "salida": 213.8834,
+      "neto": -0.004041,
+      "motivo": "dudoso",
+      "espera_bps": -24.5
+     },
+     {
+      "ticker": "MSTR",
+      "lado": "COMPRA",
+      "hora": "09:45",
+      "entrada": 67.56,
+      "salida": 67.1397,
+      "neto": -0.006969,
+      "motivo": "stop",
+      "espera_bps": -78.6
+     }
+    ]
+   },
+   "spy": -0.008896
   }
  ],
  "resumen": {
-  "dias": 36,
+  "dias": 37,
   "fechas": [
    "2026-11-05",
    "2026-11-06",
@@ -3770,7 +3806,8 @@
    "2026-12-23",
    "2026-12-28",
    "2026-12-29",
-   "2026-12-30"
+   "2026-12-30",
+   "2026-12-31"
   ],
   "agente": {
    "retorno_total": 0.0063,
@@ -3813,14 +3850,15 @@
     1.0063,
     1.0063,
     1.0063,
+    1.0063,
     1.0063
    ]
   },
   "regla": {
-   "retorno_total": -0.03424,
-   "operaciones": 279,
-   "ganadoras": 0.1398,
-   "promedio_bps": -12.41,
+   "retorno_total": -0.0353,
+   "operaciones": 281,
+   "ganadoras": 0.1388,
+   "promedio_bps": -12.71,
    "curva": [
     1.0072,
     1.00544,
@@ -3857,11 +3895,12 @@
     0.96658,
     0.96482,
     0.96482,
-    0.96576
+    0.96576,
+    0.9647
    ]
   },
   "spy": {
-   "retorno_total": -0.06656,
+   "retorno_total": -0.07486,
    "curva": [
     0.95618,
     0.95906,
@@ -3898,7 +3937,8 @@
     0.94584,
     0.94501,
     0.94194,
-    0.93344
+    0.93344,
+    0.92514
    ]
   }
  }
