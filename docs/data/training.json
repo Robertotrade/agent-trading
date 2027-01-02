@@ -1,5 +1,5 @@
 {
-  "entrenado": "2026-12-26 10:00 UTC",
+  "entrenado": "2027-01-02 10:25 UTC",
   "datos_demo": false,
   "objetivo": "ganarle al mercado (SPY) en 5 días",
   "acciones": [
@@ -104,57 +104,57 @@
     "LIN",
     "AMT"
   ],
-  "filas": 354931,
+  "filas": 355331,
   "horizonte_dias": 5,
-  "auc_promedio": 0.5099,
+  "auc_promedio": 0.5092,
   "folds": [
     {
       "fold": 1,
-      "prueba_desde": "2019-06-28",
-      "prueba_hasta": "2020-09-24",
-      "auc": 0.5128,
-      "accuracy": 0.505,
+      "prueba_desde": "2019-07-02",
+      "prueba_hasta": "2020-09-28",
+      "auc": 0.5086,
+      "accuracy": 0.5018,
       "tasa_base": 0.4944
     },
     {
       "fold": 2,
-      "prueba_desde": "2020-09-25",
-      "prueba_hasta": "2021-12-22",
-      "auc": 0.5031,
-      "accuracy": 0.4962,
-      "tasa_base": 0.4851
+      "prueba_desde": "2020-09-29",
+      "prueba_hasta": "2021-12-27",
+      "auc": 0.5005,
+      "accuracy": 0.4934,
+      "tasa_base": 0.4854
     },
     {
       "fold": 3,
-      "prueba_desde": "2021-12-23",
-      "prueba_hasta": "2023-03-24",
-      "auc": 0.5021,
-      "accuracy": 0.4953,
-      "tasa_base": 0.5181
+      "prueba_desde": "2021-12-28",
+      "prueba_hasta": "2023-03-29",
+      "auc": 0.5052,
+      "accuracy": 0.5002,
+      "tasa_base": 0.5173
     },
     {
       "fold": 4,
-      "prueba_desde": "2023-03-27",
-      "prueba_hasta": "2024-06-25",
-      "auc": 0.5148,
-      "accuracy": 0.5116,
-      "tasa_base": 0.4737
+      "prueba_desde": "2023-03-30",
+      "prueba_hasta": "2024-06-28",
+      "auc": 0.5115,
+      "accuracy": 0.5076,
+      "tasa_base": 0.4723
     },
     {
       "fold": 5,
-      "prueba_desde": "2024-06-26",
-      "prueba_hasta": "2025-09-25",
-      "auc": 0.5202,
-      "accuracy": 0.5125,
-      "tasa_base": 0.4898
+      "prueba_desde": "2024-07-01",
+      "prueba_hasta": "2025-09-30",
+      "auc": 0.5218,
+      "accuracy": 0.5134,
+      "tasa_base": 0.4911
     },
     {
       "fold": 6,
-      "prueba_desde": "2025-09-26",
-      "prueba_hasta": "2026-12-24",
-      "auc": 0.5064,
-      "accuracy": 0.5022,
-      "tasa_base": 0.4988
+      "prueba_desde": "2025-10-01",
+      "prueba_hasta": "2026-12-31",
+      "auc": 0.5075,
+      "accuracy": 0.5041,
+      "tasa_base": 0.5017
     }
   ]
 }
